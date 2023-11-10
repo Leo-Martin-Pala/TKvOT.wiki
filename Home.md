@@ -1,18 +1,23 @@
-# Welcome to the [Your Project Name] Wiki!
-Hello and welcome to the wiki for [Your Project Name]. Our goal is to provide you with detailed documentation, guides, and insights to help you navigate through the content, utilize our tools, and contribute to the project.
+# Tere tulemast TKvOT Wiki lehele!
+Tere tulemast TKvOT wiki lehele! Selle lehe eesmärk on pakkuda projektist ülevaadet ning aidata sul navigeerida läbi meie lehekülgede.
 
-### Quick Start
-If you are new to [Your Project Name], we recommend starting with the following sections:
+### Alustuseks
+Kui sinu jaoks on projekt TKvOT uus, soovitame alustada järgmiste jaotistega:
 
-- **Getting Started:** A step-by-step guide to help you get up and running with our project.
-- **Installation:** Instructions on how to install and configure the necessary software or components.
-- **Usage:** Tips and examples on how to use our tools and services effectively.
-### About the Project
-[Your Project Name] is [a brief description of your project and its purpose]. Our project is designed to [specific goals or problems it addresses]. Here, you will find:
+- **Projektist:** Saad lugeda, mis on meie projekti eesmärk.
+- **Alustus ja kasutamine** Saad teada, kuidas leheküljele minna ning mida seal teha saab.
 
-- *Documentation:* In-depth information about our codebase, APIs, and features.
-- *Tutorials:* Interactive tutorials that demonstrate various functionalities.
-- *FAQ:* Answers to frequently asked questions regarding the project.
+### Projektist
+Meie veebileht on loodud erinevate programmeerimiskeelte tutvustamiseks.
+Eesmärk on, et informaatika esimese aasta tudeng, kes on selles valdkonnas veel
+täielik võhik, saaks mingi aimduse, mis keeled on üldse olemas. Erinevad keeled on
+loodud täitma erinevaid eesmärke ja meie ülesanne ongi siis tutvustada neid ja seda
+kõik meie oma emakeeles.
 
-Thank you for visiting the [Your Project Name] wiki. We hope you find the information here valuable and look forward to your participation in our community!
+### Alustus
+Mine leheküljele "lehekülje aadress".
+Veebilehele sisenedes leiad end kõigepealt esilehel, kus on võimalik leida meid tutvustav info ja veebilehe eesmärgi tutvustus.
+Esilehelt on võimalik liikuda edasi kolmele leheküljele. Frontend, backend ja uusi huvitavaid keeli tutvustavatele veebilehtedele.
+Frontend keelte lehel saad tutvuda, mis keeli kasutatakse otse kasutaga suhtlemiseks. Backend keelte lehel saad tutvuda keeltega, mida kasutatakse andmete töötlemisel, andmebaaside haldamisel, serveri loogikal, jne... Samuti on sul võimalik tutvuda uute programmeerimiskeeltega, mis proovivad suuremat kasutusala programmeerijate seas leida.
 
+Aitäh, et külastasid TKvOT wiki lehekülge. Loodame, et leiad siit väärtuslikku teavet ja ootame sinu osalemist meie kogukonnas!
