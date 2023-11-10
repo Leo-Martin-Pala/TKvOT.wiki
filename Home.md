@@ -21,3 +21,4 @@ Esilehelt on võimalik liikuda edasi kolmele leheküljele. Frontend, backend ja 
 Frontend keelte lehel saad tutvuda, mis keeli kasutatakse otse kasutaga suhtlemiseks. Backend keelte lehel saad tutvuda keeltega, mida kasutatakse andmete töötlemisel, andmebaaside haldamisel, serveri loogikal, jne... Samuti on sul võimalik tutvuda uute programmeerimiskeeltega, mis proovivad suuremat kasutusala programmeerijate seas leida.
 
 Aitäh, et külastasid TKvOT wiki lehekülge. Loodame, et leiad siit väärtuslikku teavet ja ootame sinu osalemist meie kogukonnas!
+Lehekülje autorid on Kaido Kossas, Leo-Martin Pala, Karl Eerik Vaidla.
