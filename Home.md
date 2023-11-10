@@ -15,7 +15,7 @@ loodud täitma erinevaid eesmärke ja meie ülesanne ongi siis tutvustada neid j
 kõik meie oma emakeeles.
 
 ### Alustus ja kasutamine
-Mine leheküljele [esialgne veebileht](https://kodu.ut.ee/~leo-mart/TKvOT/html/index.html).
+Mine meie [veebilehele](https://kodu.ut.ee/~leo-mart/TKvOT/html/index.html).
 Veebilehele sisenedes leiad end kõigepealt esilehel, kus on võimalik leida meid tutvustav info ja veebilehe eesmärgi tutvustus.
 Esilehelt on võimalik liikuda edasi kolmele leheküljele. Frontend, backend ja uusi huvitavaid keeli tutvustavatele veebilehtedele.
 Frontend keelte lehel saad tutvuda, mis keeli kasutatakse otse kasutaga suhtlemiseks. Backend keelte lehel saad tutvuda keeltega, mida kasutatakse andmete töötlemisel, andmebaaside haldamisel, serveri loogikal, jne... Samuti on sul võimalik tutvuda uute programmeerimiskeeltega, mis proovivad suuremat kasutusala programmeerijate seas leida.
