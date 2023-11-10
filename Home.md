@@ -14,7 +14,7 @@ täielik võhik, saaks mingi aimduse, mis keeled on üldse olemas. Erinevad keel
 loodud täitma erinevaid eesmärke ja meie ülesanne ongi siis tutvustada neid ja seda
 kõik meie oma emakeeles.
 
-### Alustus
+### Alustus ja kasutamine
 Mine leheküljele "lehekülje aadress".
 Veebilehele sisenedes leiad end kõigepealt esilehel, kus on võimalik leida meid tutvustav info ja veebilehe eesmärgi tutvustus.
 Esilehelt on võimalik liikuda edasi kolmele leheküljele. Frontend, backend ja uusi huvitavaid keeli tutvustavatele veebilehtedele.
