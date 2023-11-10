@@ -20,5 +20,5 @@ Veebilehele sisenedes leiad end kõigepealt esilehel, kus on võimalik leida mei
 Esilehelt on võimalik liikuda edasi kolmele leheküljele. Frontend, backend ja uusi huvitavaid keeli tutvustavatele veebilehtedele.
 Frontend keelte lehel saad tutvuda, mis keeli kasutatakse otse kasutaga suhtlemiseks. Backend keelte lehel saad tutvuda keeltega, mida kasutatakse andmete töötlemisel, andmebaaside haldamisel, serveri loogikal, jne... Samuti on sul võimalik tutvuda uute programmeerimiskeeltega, mis proovivad suuremat kasutusala programmeerijate seas leida.
 
-Aitäh, et külastasid TKvOT wiki lehekülge. Loodame, et leiad siit väärtuslikku teavet ja ootame sinu osalemist meie kogukonnas!
+Aitäh, et külastasid TKvOT wiki lehekülge. Loodame, et leiad siit väärtuslikku teavet.
 Lehekülje autorid on Kaido Kossas, Leo-Martin Pala, Karl Eerik Vaidla.
