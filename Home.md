@@ -26,5 +26,5 @@ Lehekülje autorid on Kaido Kossas, Leo-Martin Pala, Karl Eerik Vaidla.
 ### Tööjaotus
 Koos: Tegime esilehe  
 Leo-Martin: Lisasin uute tehnoloogiate veebilehe sisu.  
-Kaido: Lisasin backend veebilehele sisu.  
+Kaido: Lisasin backend veebilehele sisu ja darkmode.  
 Karl: Lisasin frontend veebilehe sisu.  
