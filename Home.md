@@ -22,3 +22,6 @@ Frontend keelte lehel saad tutvuda, mis keeli kasutatakse otse kasutaga suhtlemi
 
 Aitäh, et külastasid TKvOT wiki lehekülge. Loodame, et leiad siit väärtuslikku teavet.
 Lehekülje autorid on Kaido Kossas, Leo-Martin Pala, Karl Eerik Vaidla.
+
+### Tööjaotus
+
