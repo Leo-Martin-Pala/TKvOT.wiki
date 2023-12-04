@@ -25,6 +25,6 @@ Lehekülje autorid on Kaido Kossas, Leo-Martin Pala, Karl Eerik Vaidla.
 
 ### Tööjaotus
 
-Leo-Martin: \n
-Kaido: \n
-Karl:\n
+Leo-Martin:
+Kaido:
+Karl:
