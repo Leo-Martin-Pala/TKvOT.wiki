@@ -24,7 +24,7 @@ Aitäh, et külastasid TKvOT wiki lehekülge. Loodame, et leiad siit väärtusli
 Lehekülje autorid on Kaido Kossas, Leo-Martin Pala, Karl Eerik Vaidla.
 
 ### Tööjaotus
-
-Leo-Martin:  
+Koos: Tegime esilehe
+Leo-Martin: Lisasin uute tehnoloogiate veebilehe sisu.
 Kaido: Lisasin backend veebilehele sisu.  
-Karl:  
+Karl: Lisasin frontend veebilehe sisu.
